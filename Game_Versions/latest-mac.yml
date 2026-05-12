@@ -1,0 +1,11 @@
+version: 1.0.2
+files:
+  - url: Quantum Bluff-1.0.2-arm64-mac.zip
+    sha512: G4zj0I0cUFT+Yy9Ku3EsPsjVpY8gP+HAdA4v8SFPccYq3TKAkz4wPQXAyqj46EKZ0OmvWpJJLAo9OO5bzauaZw==
+    size: 166170589
+  - url: Quantum Bluff-1.0.2-arm64.dmg
+    sha512: eJ+9/ktkxDlE1CwJVPel9+VugnXPeV8LyFrJrdA1vJ0uWhifaAe7gh9NNPumq+hU/04qiaQ1PRGDjWo+AWsnkw==
+    size: 175593091
+path: Quantum Bluff-1.0.2-arm64-mac.zip
+sha512: G4zj0I0cUFT+Yy9Ku3EsPsjVpY8gP+HAdA4v8SFPccYq3TKAkz4wPQXAyqj46EKZ0OmvWpJJLAo9OO5bzauaZw==
+releaseDate: '2026-05-12T10:19:28.131Z'
